@@ -473,11 +473,13 @@ export function App() {
       <footer className="bg-navy text-slate-400">
         <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-5 border-t border-white/10 px-5 py-8 text-sm sm:flex-row sm:px-8">
           <ProductBrand light />
-          <nav className="flex items-center gap-6" aria-label="Enlaces del pie">
+          <nav className="flex flex-wrap items-center justify-center gap-x-6 gap-y-3" aria-label="Enlaces del pie">
             <a href="#precios" className="transition-colors hover:text-white">Precios</a>
             <a href="/instalacion/" className="transition-colors hover:text-white">Instalación</a>
             <a href="/portal/" className="transition-colors hover:text-white">Mi cuenta</a>
             <a href="#faq" className="transition-colors hover:text-white">Preguntas</a>
+            <a href="/legal/terminos/" className="transition-colors hover:text-white">Términos</a>
+            <a href="/legal/privacidad/" className="transition-colors hover:text-white">Política de privacidad</a>
           </nav>
           <p>© 2026 Xport por BimFlow · Vertex</p>
         </div>
